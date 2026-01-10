@@ -357,6 +357,3 @@ See license.txt for details.
 - Added assertion counting
 - Improved error messages and statistics
 - Enhanced documentation
-
-### Version 1.0.0
-- Initial release based on STest
